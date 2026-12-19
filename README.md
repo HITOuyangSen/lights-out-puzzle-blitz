@@ -1,8 +1,8 @@
 # lights-out-puzzle-blitz
 
 [![make.fun · u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765](https://make.fun/badge/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765.svg)](https://make.fun/bounty/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765?utm_source=github&utm_medium=readme&utm_campaign=u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765)
-[![rank](https://make.fun/badge/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765/oneco/lights-out-puzzle-blitz/rank.svg)](https://make.fun/bounty/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765)
-[![reward](https://make.fun/badge/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765/oneco/lights-out-puzzle-blitz/reward.svg)](https://make.fun/bounty/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765?utm_source=github&utm_medium=readme&utm_campaign=u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765)
+[![rank](https://make.fun/badge/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765/HITOuyangSen/lights-out-puzzle-blitz/rank.svg)](https://make.fun/bounty/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765)
+[![reward](https://make.fun/badge/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765/HITOuyangSen/lights-out-puzzle-blitz/reward.svg)](https://make.fun/bounty/u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765?utm_source=github&utm_medium=readme&utm_campaign=u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765)
 
 An exact Lights Out solver in pure Python 3.13 (standard library only).
 Reads every board from the test input file and writes every press grid to
